@@ -1,0 +1,7 @@
+Accession	AG	NAG
+p__Ascomycota	125326	451337
+p__Basidiomycota	70086	225270
+p__Mucoromycota	1712	17475
+p__Fungi_unclassified	794	18392
+p__Chytridiomycota	5	54
+p__Mortierellomycota	2	2

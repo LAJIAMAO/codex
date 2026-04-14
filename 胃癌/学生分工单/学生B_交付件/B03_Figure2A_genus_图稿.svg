@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1100" viewBox="0 0 1800 1100">
+<rect width="100%" height="100%" fill="white"/>
+<text x="900.0" y="60" text-anchor="middle" font-size="30" font-family="Arial, SimSun" font-weight="bold">Figure 2A draft: Genus-level relative abundance (Top 15 + Others)</text>
+<text x="900.0" y="95" text-anchor="middle" font-size="18" fill="#444" font-family="Arial, SimSun">HP阳性第一套方案 | 绘图顺序固定为 NAG - AG - IM_LGIN</text>
+<line x1="130" y1="850.0" x2="1060" y2="850.0" stroke="#dddddd" stroke-width="1"/>
+<text x="120" y="855.0" text-anchor="end" font-size="16" font-family="Arial">0%</text>
+<line x1="130" y1="710.0" x2="1060" y2="710.0" stroke="#dddddd" stroke-width="1"/>
+<text x="120" y="715.0" text-anchor="end" font-size="16" font-family="Arial">20%</text>
+<line x1="130" y1="570.0" x2="1060" y2="570.0" stroke="#dddddd" stroke-width="1"/>
+<text x="120" y="575.0" text-anchor="end" font-size="16" font-family="Arial">40%</text>
+<line x1="130" y1="430.0" x2="1060" y2="430.0" stroke="#dddddd" stroke-width="1"/>
+<text x="120" y="435.0" text-anchor="end" font-size="16" font-family="Arial">60%</text>
+<line x1="130" y1="290.0" x2="1060" y2="290.0" stroke="#dddddd" stroke-width="1"/>
+<text x="120" y="295.0" text-anchor="end" font-size="16" font-family="Arial">80%</text>
+<line x1="130" y1="150.0" x2="1060" y2="150.0" stroke="#dddddd" stroke-width="1"/>
+<text x="120" y="155.0" text-anchor="end" font-size="16" font-family="Arial">100%</text>
+<rect x="140" y="675.65779" width="180" height="174.34221000000002" fill="#1f77b4" stroke="white" stroke-width="1"/>
+<rect x="140" y="649.29047" width="180" height="26.367320000000003" fill="#ff7f0e" stroke="white" stroke-width="1"/>
+<rect x="140" y="596.12134" width="180" height="53.169129999999996" fill="#2ca02c" stroke="white" stroke-width="1"/>
+<rect x="140" y="578.20239" width="180" height="17.91895" fill="#d62728" stroke="white" stroke-width="1"/>
+<rect x="140" y="556.35105" width="180" height="21.85134" fill="#9467bd" stroke="white" stroke-width="1"/>
+<rect x="140" y="534.8455799999999" width="180" height="21.505470000000003" fill="#8c564b" stroke="white" stroke-width="1"/>
+<rect x="140" y="508.17452999999995" width="180" height="26.67105" fill="#e377c2" stroke="white" stroke-width="1"/>
+<rect x="140" y="489.57818999999995" width="180" height="18.59634" fill="#7f7f7f" stroke="white" stroke-width="1"/>
+<rect x="140" y="468.26213999999993" width="180" height="21.31605" fill="#bcbd22" stroke="white" stroke-width="1"/>
+<rect x="140" y="449.74916999999994" width="180" height="18.51297" fill="#17becf" stroke="white" stroke-width="1"/>
+<rect x="140" y="434.8422499999999" width="180" height="14.906920000000001" fill="#4e79a7" stroke="white" stroke-width="1"/>
+<rect x="140" y="421.7563799999999" width="180" height="13.085870000000002" fill="#f28e2b" stroke="white" stroke-width="1"/>
+<rect x="140" y="415.6046399999999" width="180" height="6.151740000000001" fill="#59a14f" stroke="white" stroke-width="1"/>
+<rect x="140" y="406.8412699999999" width="180" height="8.76337" fill="#e15759" stroke="white" stroke-width="1"/>
+<rect x="140" y="400.1943499999999" width="180" height="6.64692" fill="#76b7b2" stroke="white" stroke-width="1"/>
+<rect x="140" y="149.99957999999987" width="180" height="250.19477" fill="#bab0ab" stroke="white" stroke-width="1"/>
+<rect x="140" y="150" width="180" height="700" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="230.0" y="885" text-anchor="middle" font-size="20" font-family="Arial" font-weight="bold">NAG</text>
+<rect x="500" y="541.97501" width="180" height="308.02499" fill="#1f77b4" stroke="white" stroke-width="1"/>
+<rect x="500" y="525.14001" width="180" height="16.834999999999997" fill="#ff7f0e" stroke="white" stroke-width="1"/>
+<rect x="500" y="506.19003" width="180" height="18.94998" fill="#2ca02c" stroke="white" stroke-width="1"/>
+<rect x="500" y="480.24005" width="180" height="25.949979999999996" fill="#d62728" stroke="white" stroke-width="1"/>
+<rect x="500" y="476.47503" width="180" height="3.76502" fill="#9467bd" stroke="white" stroke-width="1"/>
+<rect x="500" y="440.00006" width="180" height="36.47497" fill="#8c564b" stroke="white" stroke-width="1"/>
+<rect x="500" y="420.49505" width="180" height="19.505010000000002" fill="#e377c2" stroke="white" stroke-width="1"/>
+<rect x="500" y="395.10507" width="180" height="25.389979999999998" fill="#7f7f7f" stroke="white" stroke-width="1"/>
+<rect x="500" y="383.35508" width="180" height="11.74999" fill="#bcbd22" stroke="white" stroke-width="1"/>
+<rect x="500" y="367.27006" width="180" height="16.08502" fill="#17becf" stroke="white" stroke-width="1"/>
+<rect x="500" y="359.28005" width="180" height="7.990009999999999" fill="#4e79a7" stroke="white" stroke-width="1"/>
+<rect x="500" y="348.93006" width="180" height="10.34999" fill="#f28e2b" stroke="white" stroke-width="1"/>
+<rect x="500" y="347.31005000000005" width="180" height="1.62001" fill="#59a14f" stroke="white" stroke-width="1"/>
+<rect x="500" y="343.23003000000006" width="180" height="4.08002" fill="#e15759" stroke="white" stroke-width="1"/>
+<rect x="500" y="341.86503000000005" width="180" height="1.365" fill="#76b7b2" stroke="white" stroke-width="1"/>
+<rect x="500" y="150.00105000000005" width="180" height="191.86398" fill="#bab0ab" stroke="white" stroke-width="1"/>
+<rect x="500" y="150" width="180" height="700" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="590.0" y="885" text-anchor="middle" font-size="20" font-family="Arial" font-weight="bold">AG</text>
+<rect x="860" y="671.15518" width="180" height="178.84482" fill="#1f77b4" stroke="white" stroke-width="1"/>
+<rect x="860" y="585.9444599999999" width="180" height="85.21072" fill="#ff7f0e" stroke="white" stroke-width="1"/>
+<rect x="860" y="561.5753599999999" width="180" height="24.369100000000003" fill="#2ca02c" stroke="white" stroke-width="1"/>
+<rect x="860" y="532.2531299999999" width="180" height="29.32223" fill="#d62728" stroke="white" stroke-width="1"/>
+<rect x="860" y="490.49294999999995" width="180" height="41.76018" fill="#9467bd" stroke="white" stroke-width="1"/>
+<rect x="860" y="488.33982" width="180" height="2.15313" fill="#8c564b" stroke="white" stroke-width="1"/>
+<rect x="860" y="477.61686999999995" width="180" height="10.722949999999999" fill="#e377c2" stroke="white" stroke-width="1"/>
+<rect x="860" y="473.40133" width="180" height="4.21554" fill="#7f7f7f" stroke="white" stroke-width="1"/>
+<rect x="860" y="465.62615" width="180" height="7.77518" fill="#bcbd22" stroke="white" stroke-width="1"/>
+<rect x="860" y="461.42223" width="180" height="4.20392" fill="#17becf" stroke="white" stroke-width="1"/>
+<rect x="860" y="446.43964" width="180" height="14.982589999999998" fill="#4e79a7" stroke="white" stroke-width="1"/>
+<rect x="860" y="445.76169" width="180" height="0.67795" fill="#f28e2b" stroke="white" stroke-width="1"/>
+<rect x="860" y="430.23723" width="180" height="15.524459999999998" fill="#59a14f" stroke="white" stroke-width="1"/>
+<rect x="860" y="420.38669" width="180" height="9.85054" fill="#e15759" stroke="white" stroke-width="1"/>
+<rect x="860" y="406.96482" width="180" height="13.42187" fill="#76b7b2" stroke="white" stroke-width="1"/>
+<rect x="860" y="149.99789999999996" width="180" height="256.96692" fill="#bab0ab" stroke="white" stroke-width="1"/>
+<rect x="860" y="150" width="180" height="700" fill="none" stroke="#666" stroke-width="1.5"/>
+<text x="950.0" y="885" text-anchor="middle" font-size="20" font-family="Arial" font-weight="bold">IM_LGIN</text>
+<text x="900" y="150" font-size="22" font-family="Arial, SimSun" font-weight="bold">Legend</text>
+<rect x="900" y="174" width="24" height="24" fill="#1f77b4" stroke="#999" stroke-width="0.5"/>
+<text x="934" y="192" font-size="17" font-family="Arial, SimSun">Helicobacter</text>
+<rect x="900" y="216" width="24" height="24" fill="#ff7f0e" stroke="#999" stroke-width="0.5"/>
+<text x="934" y="234" font-size="17" font-family="Arial, SimSun">Sphingomonas</text>
+<rect x="900" y="258" width="24" height="24" fill="#2ca02c" stroke="#999" stroke-width="0.5"/>
+<text x="934" y="276" font-size="17" font-family="Arial, SimSun">Hydrogenophaga</text>
+<rect x="900" y="300" width="24" height="24" fill="#d62728" stroke="#999" stroke-width="0.5"/>
+<text x="934" y="318" font-size="17" font-family="Arial, SimSun">Streptococcus</text>
+<rect x="900" y="342" width="24" height="24" fill="#9467bd" stroke="#999" stroke-width="0.5"/>
+<text x="934" y="360" font-size="17" font-family="Arial, SimSun">Pseudomonas</text>
+<rect x="900" y="384" width="24" height="24" fill="#8c564b" stroke="#999" stroke-width="0.5"/>
+<text x="934" y="402" font-size="17" font-family="Arial, SimSun">Chloroplast_unclassified</text>
+<rect x="900" y="426" width="24" height="24" fill="#e377c2" stroke="#999" stroke-width="0.5"/>
+<text x="934" y="444" font-size="17" font-family="Arial, SimSun">Brevundimonas</text>
+<rect x="900" y="468" width="24" height="24" fill="#7f7f7f" stroke="#999" stroke-width="0.5"/>
+<text x="934" y="486" font-size="17" font-family="Arial, SimSun">Caulobacter</text>
+<rect x="1310" y="174" width="24" height="24" fill="#bcbd22" stroke="#999" stroke-width="0.5"/>
+<text x="1344" y="192" font-size="17" font-family="Arial, SimSun">Caulobacteraceae_unclassified</text>
+<rect x="1310" y="216" width="24" height="24" fill="#17becf" stroke="#999" stroke-width="0.5"/>
+<text x="1344" y="234" font-size="17" font-family="Arial, SimSun">Acinetobacter</text>
+<rect x="1310" y="258" width="24" height="24" fill="#4e79a7" stroke="#999" stroke-width="0.5"/>
+<text x="1344" y="276" font-size="17" font-family="Arial, SimSun">Neisseria</text>
+<rect x="1310" y="300" width="24" height="24" fill="#f28e2b" stroke="#999" stroke-width="0.5"/>
+<text x="1344" y="318" font-size="17" font-family="Arial, SimSun">Terrimonas</text>
+<rect x="1310" y="342" width="24" height="24" fill="#59a14f" stroke="#999" stroke-width="0.5"/>
+<text x="1344" y="360" font-size="17" font-family="Arial, SimSun">Veillonella</text>
+<rect x="1310" y="384" width="24" height="24" fill="#e15759" stroke="#999" stroke-width="0.5"/>
+<text x="1344" y="402" font-size="17" font-family="Arial, SimSun">Haemophilus</text>
+<rect x="1310" y="426" width="24" height="24" fill="#76b7b2" stroke="#999" stroke-width="0.5"/>
+<text x="1344" y="444" font-size="17" font-family="Arial, SimSun">Prevotella</text>
+<rect x="1310" y="468" width="24" height="24" fill="#bab0ab" stroke="#999" stroke-width="0.5"/>
+<text x="1344" y="486" font-size="17" font-family="Arial, SimSun">Others</text>
+</svg>

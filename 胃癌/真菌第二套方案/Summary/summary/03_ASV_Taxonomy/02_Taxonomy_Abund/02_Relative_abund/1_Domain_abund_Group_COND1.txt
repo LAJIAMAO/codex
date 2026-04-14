@@ -1,0 +1,2 @@
+Domain	GPC_GPL	NAG
+d__Fungi	100.00000	100.00000

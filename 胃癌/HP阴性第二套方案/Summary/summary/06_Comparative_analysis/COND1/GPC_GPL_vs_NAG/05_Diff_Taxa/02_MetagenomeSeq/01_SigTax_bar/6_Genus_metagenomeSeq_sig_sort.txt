@@ -1,0 +1,8 @@
+Genus	GPC_GPL1	GPC_GPL2	GPC_GPL3	GPC_GPL4	GPC_GPL5	GPC_GPL6	GPC_GPL7	GPC_GPL8	GPC_GPL9	GPC_GPL10	NAG1	NAG2	NAG3	NAG4	NAG5	NAG6	NAG7	NAG8	NAG9	NAG10
+g__Pseudoleptotrichia	0.02	0	3.46	0	0.13	0	0	0.28	0.385	0	0.005	0	0.185	0	0.005	0	0	0	0.03	0.005
+g__Clostridia_vadinBB60_group_unclassified	0.01	0.065	0	1.71	0.015	0.02	0.01	0.01	0	0	0	0.01	0.01	0.005	0.01	0	0	0	0.005	0.01
+g__TM7x	0	0.01	0	0	0	0	0	0	0	0	0	0	0.11	0.055	0	0.005	0	0.045	0	0.025
+g__Rhodospirillales_unclassified	0	0	0	0.02	0	0	0	0	0	0	0.055	0	0.005	0	0.01	0	0.005	0.005	0	0
+g__Gastranaerophilaceae_unclassified	0	0	0	0	0	0	0	0	0	0	0.01	0.015	0.01	0	0.005	0	0	0	0	0.005
+g__Niveispirillum	0	0	0	0	0	0	0	0	0	0	0.005	0.02	0.015	0	0.005	0	0	0	0	0
+g__Ruminococcus	0.005	0	0.01	0	0	0.005	0	0.005	0	0	0	0	0	0.005	0	0	0	0	0	0

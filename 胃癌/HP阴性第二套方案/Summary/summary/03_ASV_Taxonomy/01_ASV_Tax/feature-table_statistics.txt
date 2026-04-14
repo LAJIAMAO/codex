@@ -1,0 +1,35 @@
+Num samples: 20
+Num observations: 2043
+Total count: 1416624
+Table density (fraction of non-zero values): 0.127
+
+Counts/sample summary:
+ Min: 23867.000
+ Max: 78929.000
+ Median: 74927.500
+ Mean: 70831.200
+ Std. dev.: 11530.918
+ Sample Metadata Categories: None provided
+ Observation Metadata Categories: None provided
+
+Counts/sample detail:
+GPC_GPL9: 23867.000
+GPC_GPL4: 64797.000
+GPC_GPL3: 64850.000
+NAG3: 68032.000
+GPC_GPL8: 68600.000
+NAG8: 69854.000
+NAG6: 71104.000
+NAG5: 71367.000
+GPC_GPL2: 73682.000
+GPC_GPL5: 74658.000
+GPC_GPL6: 75197.000
+NAG7: 75450.000
+NAG10: 75607.000
+NAG9: 75668.000
+NAG2: 76020.000
+GPC_GPL10: 76562.000
+NAG1: 76763.000
+NAG4: 77688.000
+GPC_GPL1: 77929.000
+GPC_GPL7: 78929.000

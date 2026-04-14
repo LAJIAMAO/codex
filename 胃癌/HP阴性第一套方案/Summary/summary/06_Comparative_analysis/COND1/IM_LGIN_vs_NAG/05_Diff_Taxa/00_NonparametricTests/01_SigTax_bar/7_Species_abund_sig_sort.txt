@@ -1,0 +1,10 @@
+Species	IM_LGIN1	IM_LGIN2	IM_LGIN3	IM_LGIN4	IM_LGIN5	IM_LGIN6	IM_LGIN7	NAG10	NAG1	NAG2	NAG3	NAG4	NAG5	NAG6	NAG7	NAG8	NAG9
+s__Akkermansia_unclassified	0.135	0.02	0.32	0	0.095	0.125	0.07	0.1	0.24	0.19	0.23	0.125	0.32	0.165	0.1	0.165	0.61
+s__Rothia_unclassified	0	0.025	0.005	0.04	0.03	0.005	0.005	0.045	0.01	0.01	0.855	0.045	0.03	0.045	0.015	0.925	0.545
+s__Leptotrichia_unclassified	0	0	0	0	0.03	0	0	0.13	0.145	0	1.17	0.095	0	0.05	0.005	0.055	0.12
+s__Roseburia_unclassified	0.005	0.015	0.005	0	0	0.01	0.015	0.01	0.02	0.01	0.015	0.035	0.02	0.02	0.02	0.03	0.015
+s__Klebsiella_aerogenes	0	0	0	0	0	0	0	0.07	0.04	0.035	0.025	0	0	0	0	0	0.005
+s__Enhydrobacter_unclassified	0.01	0.035	0.01	0.045	0	0.015	0	0	0	0.01	0	0.015	0	0	0	0	0
+s__Candidatus_Saccharimonas_unclassified	0.01	0	0	0	0.005	0	0	0.005	0.035	0	0.02	0.005	0.01	0.025	0.01	0.01	0
+s__Leuconostoc_unclassified	0.025	0.005	0.005	0	0	0.005	0.005	0	0	0.005	0	0	0.005	0	0	0	0
+s__Photobacterium_unclassified	0	0	0.03	0	0	0.01	0.01	0	0	0	0	0	0	0	0	0	0

@@ -1,0 +1,13 @@
+Comparison	Taxa	Method	Group	LDA	P.unadj	P.adj	Significance
+AG - NAG	d__Bacteria|p__Bacillota|c__Negativicutes|o__Veillonellales-Selenomonadales|f__Selenomonadaceae	LEfSe	NAG	3.10951190757627	0.0338674112411686	0.0338674112411686	yes
+AG - NAG	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Bacteroidales|f__Muribaculaceae	LEfSe	NAG	3.03435073885521	0.0422385446799481	0.0422385446799481	yes
+AG - NAG	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Bacteroidales|f__Muribaculaceae|g__Muribaculaceae_unclassified	LEfSe	NAG	3.02440019552809	0.0422385446799481	0.0422385446799481	yes
+AG - NAG	d__Bacteria|p__Bacteroidota|c__Bacteroidia|o__Bacteroidales|f__Muribaculaceae|g__Muribaculaceae_unclassified|s__Muribaculaceae_unclassified	LEfSe	NAG	3.02440019552809	0.0422385446799481	0.0422385446799481	yes
+AG - NAG	d__Bacteria|p__Planctomycetota	LEfSe	NAG	2.82318146140462	0.0366590691615329	0.0366590691615329	no
+AG - NAG	d__Bacteria|p__Bacillota|c__Clostridia|o__Lachnospirales|f__Lachnospiraceae|g__Oribacterium	LEfSe	AG	2.22246104808478	0.0497959030506297	0.0497959030506297	no
+AG - NAG	d__Bacteria|p__Bacillota|c__Clostridia|o__Lachnospirales|f__Lachnospiraceae|g__Oribacterium|s__Oribacterium_unclassified	LEfSe	AG	2.22246104808478	0.0497959030506297	0.0497959030506297	no
+AG - NAG	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Enterobacterales|f__Aeromonadaceae	LEfSe	NAG	2.20556113406166	0.0168704236369733	0.0168704236369733	no
+AG - NAG	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Enterobacterales|f__Aeromonadaceae|g__Aeromonas	LEfSe	NAG	2.11910064472195	0.016564186769579	0.016564186769579	no
+AG - NAG	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Enterobacterales|f__Aeromonadaceae|g__Aeromonas|s__Aeromonas_unclassified	LEfSe	NAG	2.11910064472195	0.016564186769579	0.016564186769579	no
+AG - NAG	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Mycobacteriales|f__Corynebacteriaceae|g__Corynebacterium	LEfSe	AG	1.99419687920377	0.0342911067346364	0.0342911067346364	no
+AG - NAG	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Mycobacteriales|f__Corynebacteriaceae	LEfSe	AG	1.98665659057073	0.040584199761317	0.040584199761317	no

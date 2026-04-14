@@ -1,0 +1,22 @@
+Comparison	Taxa	Method	Group	LDA	P.unadj	P.adj	Significance
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Dothideomycetes	LEfSe	IM_LGIN	5.26318707209624	0.0375663660258565	0.0375663660258565	yes
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Dothideomycetes|o__Cladosporiales	LEfSe	IM_LGIN	5.24284422361517	0.0360032283204759	0.0360032283204759	yes
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Dothideomycetes|o__Cladosporiales|f__Cladosporiaceae	LEfSe	IM_LGIN	5.24284422361517	0.0360032283204759	0.0360032283204759	yes
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Dothideomycetes|o__Cladosporiales|f__Cladosporiaceae|g__Cladosporium	LEfSe	IM_LGIN	5.24284422361517	0.0360032283204759	0.0360032283204759	yes
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Dothideomycetes|o__Cladosporiales|f__Cladosporiaceae|g__Cladosporium|s__Cladosporium_herbarum	LEfSe	IM_LGIN	5.03178396462169	0.0409072671524681	0.0409072671524681	yes
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Eurotiomycetes	LEfSe	IM_LGIN	4.72865495605348	0.0353377457165844	0.0353377457165844	yes
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Eurotiomycetes|o__Eurotiales	LEfSe	IM_LGIN	4.54037217334819	0.00778429971630484	0.00778429971630484	yes
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Dothideomycetes|o__Cladosporiales|f__Cladosporiaceae|g__Cladosporium|s__Cladosporium_unclassified	LEfSe	IM_LGIN	4.53623653766481	0.0353767180977586	0.0353767180977586	yes
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Eurotiomycetes|o__Eurotiales|f__Aspergillaceae	LEfSe	IM_LGIN	4.5283157472096	0.0105917283396656	0.0105917283396656	yes
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Eurotiomycetes|o__Eurotiales|f__Aspergillaceae|g__Aspergillus	LEfSe	IM_LGIN	4.48418159007022	0.0428321098965863	0.0428321098965863	yes
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Eurotiomycetes|o__Eurotiales|f__Aspergillaceae|g__Penicillium	LEfSe	IM_LGIN	3.57620590500442	0.0320627930649469	0.0320627930649469	yes
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Eurotiomycetes|o__Eurotiales|f__Aspergillaceae|g__Aspergillus|s__Aspergillus_unclassified	LEfSe	IM_LGIN	3.33893798653755	0.0381402712283335	0.0381402712283335	yes
+AG - IM_LGIN	d__Fungi|p__Basidiomycota|c__Agaricomycetes|o__Agaricales|f__Psathyrellaceae	LEfSe	IM_LGIN	1.83651093177333	0.00155235996015697	0.00155235996015697	no
+AG - IM_LGIN	d__Fungi|p__Basidiomycota|c__Agaricomycetes|o__Agaricales|f__Psathyrellaceae|g__Coprinellus	LEfSe	IM_LGIN	1.64547949553396	0.00464878847009159	0.00464878847009159	no
+AG - IM_LGIN	d__Fungi|p__Basidiomycota|c__Agaricomycetes|o__Agaricales|f__Psathyrellaceae|g__Coprinellus|s__Coprinellus_radians	LEfSe	IM_LGIN	1.64547949553395	0.00464878847009159	0.00464878847009159	no
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Sordariomycetes|o__Microascales|f__Halosphaeriaceae	LEfSe	IM_LGIN	1.29896470732975	0.0352749119712926	0.0352749119712926	no
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Sordariomycetes|o__Magnaporthales|f__Pyriculariaceae	LEfSe	IM_LGIN	1.26043648906697	0.0352749119712926	0.0352749119712926	no
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Sordariomycetes|o__Magnaporthales|f__Pyriculariaceae|g__Pyricularia	LEfSe	IM_LGIN	1.26043648906693	0.0352749119712926	0.0352749119712926	no
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Sordariomycetes|o__Magnaporthales|f__Pyriculariaceae|g__Pyricularia|s__Pyricularia_unclassified	LEfSe	IM_LGIN	1.26043648906685	0.0352749119712926	0.0352749119712926	no
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Sordariomycetes|o__Magnaporthales	LEfSe	IM_LGIN	1.26043648906666	0.0352749119712926	0.0352749119712926	no
+AG - IM_LGIN	d__Fungi|p__Ascomycota|c__Sordariomycetes|o__Hypocreales|f__Nectriaceae|g__Fusarium|s__Fusarium_verticillioides	LEfSe	IM_LGIN	1.04763077378465	0.0349699805097763	0.0349699805097763	no

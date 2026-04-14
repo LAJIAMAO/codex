@@ -1,0 +1,3 @@
+Group	color
+GPC_GPL	#eb0973
+NAG	#39a6dd

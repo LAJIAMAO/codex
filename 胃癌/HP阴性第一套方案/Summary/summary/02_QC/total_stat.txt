@@ -1,0 +1,2 @@
+Samples	All_Raw_Reads	All_Valid_Reads	Average_Valid_Reads	Standard_Deviation
+20	1679206	1555272	77763.60	4583.55

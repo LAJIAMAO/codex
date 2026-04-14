@@ -1,0 +1,7 @@
+Phylum	IM_LGIN	AG
+p__Ascomycota	11853.63636	8355.06667
+p__Basidiomycota	1003.36364	4672.40000
+p__Fungi_unclassified	330.72727	52.93333
+p__Mucoromycota	1.81818	114.13333
+p__Mortierellomycota	4.36364	0.13333
+p__Chytridiomycota	1.09091	0.33333

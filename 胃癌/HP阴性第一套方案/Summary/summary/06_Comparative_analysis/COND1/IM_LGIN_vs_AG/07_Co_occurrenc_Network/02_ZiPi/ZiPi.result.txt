@@ -1,0 +1,121 @@
+ASV_ID	z	module	p	roles	label	role_7
+ASV_14	0	13	0	Peripherals		ultra peripheral
+ASV_159	0	13	0	Peripherals		ultra peripheral
+ASV_174	-1.96396101212393	4	0	Peripherals		ultra peripheral
+ASV_28	0	4	0	Peripherals		ultra peripheral
+ASV_445	0.654653670707977	4	0	Peripherals		ultra peripheral
+ASV_427	0.654653670707977	4	0	Peripherals		ultra peripheral
+ASV_333	0.654653670707977	4	0	Peripherals		ultra peripheral
+ASV_125	0.654653670707977	4	0	Peripherals		ultra peripheral
+ASV_316	0.327326835353989	4	0	Peripherals		ultra peripheral
+ASV_474	0.654653670707977	4	0	Peripherals		ultra peripheral
+ASV_234	0.654653670707977	4	0	Peripherals		ultra peripheral
+ASV_177	0.327326835353989	4	0	Peripherals		ultra peripheral
+ASV_462	0	4	0.444444444444444	Peripherals		peripheral
+ASV_103	-2.29128784747792	4	0	Peripherals		ultra peripheral
+ASV_295	-0.327326835353989	4	0	Peripherals		ultra peripheral
+ASV_54	-0.176575279102303	7	0	Peripherals		ultra peripheral
+ASV_17	0.804398493688268	7	0	Peripherals		ultra peripheral
+ASV_6	1.29488538008355	7	0	Peripherals		ultra peripheral
+ASV_25	2.27585915287413	7	0	Peripherals		ultra peripheral
+ASV_56	1.78537226647884	7	0	Peripherals		ultra peripheral
+ASV_4	-0.176575279102303	7	0	Peripherals		ultra peripheral
+ASV_35	0.804398493688268	7	0	Peripherals		ultra peripheral
+ASV_62	-0.667062165497588	7	0	Peripherals		ultra peripheral
+ASV_34	-0.667062165497588	7	0	Peripherals		ultra peripheral
+ASV_63	-0.176575279102303	7	0	Peripherals		ultra peripheral
+ASV_42	1.78537226647884	7	0	Peripherals		ultra peripheral
+ASV_22	0.804398493688268	7	0	Peripherals		ultra peripheral
+ASV_53	-0.667062165497588	7	0	Peripherals		ultra peripheral
+ASV_145	0.313911607292983	7	0	Peripherals		ultra peripheral
+ASV_195	-0.667062165497588	7	0	Peripherals		ultra peripheral
+ASV_161	-1.15754905189287	7	0.408163265306122	Peripherals		peripheral
+ASV_129	-1.15754905189287	7	0	Peripherals		ultra peripheral
+ASV_32	-0.667062165497588	7	0	Peripherals		ultra peripheral
+ASV_50	-1.15754905189287	7	0	Peripherals		ultra peripheral
+ASV_92	-1.15754905189287	7	0	Peripherals		ultra peripheral
+ASV_104	-0.667062165497588	7	0	Peripherals		ultra peripheral
+ASV_38	-0.176575279102303	7	0.375	Peripherals		peripheral
+ASV_21	0.313911607292983	7	0	Peripherals		ultra peripheral
+ASV_16	-0.667062165497588	7	0	Peripherals		ultra peripheral
+ASV_33	-0.176575279102303	7	0.444444444444444	Peripherals		peripheral
+ASV_138	-0.159330376055857	9	0	Peripherals		ultra peripheral
+ASV_27	0.579383185657662	9	0	Peripherals		ultra peripheral
+ASV_89	0.825621039562169	9	0	Peripherals		ultra peripheral
+ASV_69	0.579383185657662	9	0	Peripherals		ultra peripheral
+ASV_79	0.825621039562169	9	0	Peripherals		ultra peripheral
+ASV_12	0.825621039562169	9	0	Peripherals		ultra peripheral
+ASV_84	0.579383185657662	9	0	Peripherals		ultra peripheral
+ASV_39	0.579383185657662	9	0	Peripherals		ultra peripheral
+ASV_61	-2.37547106119642	9	0	Peripherals		ultra peripheral
+ASV_57	0.333145331753156	9	0	Peripherals		ultra peripheral
+ASV_75	0.333145331753156	9	0	Peripherals		ultra peripheral
+ASV_85	0.333145331753156	9	0	Peripherals		ultra peripheral
+ASV_30	0.333145331753156	9	0	Peripherals		ultra peripheral
+ASV_49	0.0869074778486495	9	0	Peripherals		ultra peripheral
+ASV_5	-0.65180608386487	9	0	Peripherals		ultra peripheral
+ASV_117	-2.37547106119642	9	0.32	Peripherals		peripheral
+ASV_1	-0.65180608386487	9	0.21875	Peripherals		peripheral
+ASV_112	1.60623898543462	8	0.197530864197531	Peripherals		peripheral
+ASV_218	-0.263710878205684	8	0.21875	Peripherals		peripheral
+ASV_48	2.22955560664806	8	0	Peripherals		ultra peripheral
+ASV_107	0.359605743007751	8	0.21875	Peripherals		peripheral
+ASV_217	-0.887027499419119	8	0	Peripherals		ultra peripheral
+ASV_111	-0.887027499419119	8	0.5	Peripherals		peripheral
+ASV_100	-0.263710878205684	8	0	Peripherals		ultra peripheral
+ASV_98	-0.887027499419119	8	0	Peripherals		ultra peripheral
+ASV_74	0.982922364221186	8	0	Peripherals		ultra peripheral
+ASV_120	0.359605743007751	8	0	Peripherals		ultra peripheral
+ASV_154	2.22955560664806	8	0	Peripherals		ultra peripheral
+ASV_157	-0.263710878205684	8	0	Peripherals		ultra peripheral
+ASV_163	-0.887027499419119	8	0	Peripherals		ultra peripheral
+ASV_156	-0.263710878205684	8	0	Peripherals		ultra peripheral
+ASV_188	-0.887027499419119	8	0	Peripherals		ultra peripheral
+ASV_52	0.359605743007751	8	0	Peripherals		ultra peripheral
+ASV_176	-0.887027499419119	8	0	Peripherals		ultra peripheral
+ASV_95	-0.887027499419119	8	0	Peripherals		ultra peripheral
+ASV_136	-0.887027499419119	8	0	Peripherals		ultra peripheral
+ASV_202	0.359605743007751	8	0	Peripherals		ultra peripheral
+ASV_139	1.60623898543462	8	0	Peripherals		ultra peripheral
+ASV_181	0.359605743007751	8	0	Peripherals		ultra peripheral
+ASV_130	-0.263710878205684	8	0	Peripherals		ultra peripheral
+ASV_51	-0.263710878205684	8	0	Peripherals		ultra peripheral
+ASV_133	-0.887027499419119	8	0	Peripherals		ultra peripheral
+ASV_64	-0.887027499419119	8	0	Peripherals		ultra peripheral
+ASV_168	0	1	0	Peripherals		ultra peripheral
+ASV_110	0	1	0	Peripherals		ultra peripheral
+ASV_10	-0.333333333333333	5	0	Peripherals		ultra peripheral
+ASV_18	1.46666666666667	5	0	Peripherals		ultra peripheral
+ASV_40	0.266666666666667	5	0	Peripherals		ultra peripheral
+ASV_113	0.866666666666667	5	0	Peripherals		ultra peripheral
+ASV_11	0.266666666666667	5	0	Peripherals		ultra peripheral
+ASV_72	-0.333333333333333	5	0.21875	Peripherals		peripheral
+ASV_96	0.266666666666667	5	0	Peripherals		ultra peripheral
+ASV_7	-0.333333333333333	5	0	Peripherals		ultra peripheral
+ASV_83	-2.13333333333333	5	0	Peripherals		ultra peripheral
+ASV_45	0.944911182523068	10	0	Peripherals		ultra peripheral
+ASV_26	0.944911182523068	10	0	Peripherals		ultra peripheral
+ASV_65	-0.377964473009227	10	0	Peripherals		ultra peripheral
+ASV_137	-1.70084012854152	10	0	Peripherals		ultra peripheral
+ASV_44	-0.377964473009227	10	0	Peripherals		ultra peripheral
+ASV_67	-0.377964473009227	10	0	Peripherals		ultra peripheral
+ASV_36	0.944911182523068	10	0	Peripherals		ultra peripheral
+ASV_93	0	11	0	Peripherals		ultra peripheral
+ASV_77	0	11	0	Peripherals		ultra peripheral
+ASV_46	0.106198848810718	2	0	Peripherals		ultra peripheral
+ASV_60	1.59298273216077	2	0	Peripherals		ultra peripheral
+ASV_13	0.849590790485746	2	0	Peripherals		ultra peripheral
+ASV_105	-0.63719309286431	2	0	Peripherals		ultra peripheral
+ASV_68	-0.63719309286431	2	0	Peripherals		ultra peripheral
+ASV_70	-1.38058503453934	2	0	Peripherals		ultra peripheral
+ASV_71	0.106198848810718	2	0	Peripherals		ultra peripheral
+ASV_15	1.58113883008419	6	0	Peripherals		ultra peripheral
+ASV_81	-0.790569415042095	6	0	Peripherals		ultra peripheral
+ASV_24	0.790569415042095	6	0	Peripherals		ultra peripheral
+ASV_78	0	6	0	Peripherals		ultra peripheral
+ASV_144	-0.790569415042095	6	0	Peripherals		ultra peripheral
+ASV_20	-0.790569415042095	6	0	Peripherals		ultra peripheral
+ASV_47	0	12	0	Peripherals		ultra peripheral
+ASV_114	0	12	0	Peripherals		ultra peripheral
+ASV_222	0	3	0	Peripherals		ultra peripheral
+ASV_126	0	3	0	Peripherals		ultra peripheral

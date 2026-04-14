@@ -1,0 +1,24 @@
+
+Number of samples in each treatment group:
+
+     AG IM_LGIN 
+      7      27 
+
+Relative Abundance with trait (mean):
+        AG    IM_LGIN 
+0.11878500 0.09020298 
+
+Relative Abundance with trait (median):
+        AG    IM_LGIN 
+0.13512503 0.06157412 
+
+Standard deviation:
+        AG    IM_LGIN 
+0.07104557 0.09395529 
+
+Mann-Whitney-Wilcoxon Test was performed.
+p-values is:
+0.1385474 
+
+FDR-corrected p-value is:
+0.1385474 

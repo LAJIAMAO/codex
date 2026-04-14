@@ -1,0 +1,11 @@
+Species	GPC_GPL1	GPC_GPL2	GPC_GPL3	GPC_GPL4	GPC_GPL5	GPC_GPL6	GPC_GPL7	GPC_GPL8	GPC_GPL9	GPC_GPL10	NAG1	NAG2	NAG3	NAG4	NAG5	NAG6	NAG7	NAG8	NAG9	NAG10
+s__Ligilactobacillus_unclassified	0.025	0.005	0.025	4.705	0.01	0.025	0.05	0.01	0	0.035	0.035	0.03	0.045	0.075	0.285	0.25	0.03	0.045	0.015	0.035
+s__Muribaculaceae_unclassified	0.075	0.115	0.1	0	0.12	0.11	0.115	0.09	0	0.14	0.085	0.07	0.135	0.12	0.35	0.435	0.12	0.13	1.49	0.19
+s__Akkermansia_unclassified	0.125	0.05	0.36	0	0.105	0.105	0.07	0.215	0.04	0.075	0.21	0.16	0.22	0.135	0.365	0.175	0.1	0.165	0.625	0.13
+s__Leptotrichia_unclassified	0	0	0	0	0.045	0	0	0	0.645	0	0.19	0	1.21	0.12	0	0.07	0.005	0.1	0.105	0.175
+s__TM7x_unclassified	0	0.01	0	0	0	0	0	0	0	0	0	0	0.11	0.055	0	0.005	0	0.045	0	0.025
+s__Klebsiella_aerogenes	0	0	0	0	0	0	0	0	0	0	0.025	0.07	0.035	0	0	0	0	0	0.025	0.04
+s__Rhizobiaceae_unclassified	0	0	0.01	0	0	0	0	0	0	0.005	0.045	0.015	0.01	0.01	0	0	0	0.005	0.01	0.005
+s__GCA-900066575_unclassified	0	0	0.005	0	0	0.005	0	0	0	0	0.01	0.005	0.005	0	0.03	0.015	0	0	0.025	0
+s__Gastranaerophilaceae_unclassified	0	0	0	0	0	0	0	0	0	0	0.01	0.015	0.01	0	0.005	0	0	0	0	0.005
+s__Niveispirillum_unclassified	0	0	0	0	0	0	0	0	0	0	0.005	0.02	0.015	0	0.005	0	0	0	0	0

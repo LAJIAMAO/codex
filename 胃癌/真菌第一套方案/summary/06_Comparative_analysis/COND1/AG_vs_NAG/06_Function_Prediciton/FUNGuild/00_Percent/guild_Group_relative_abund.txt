@@ -1,0 +1,64 @@
+group	AG	NAG
+Animal Pathogen	0.265245958155687	0.267625634722144
+Plant Pathogen-Wood Saprotroph	0.116746048243439	0.206360957628702
+Undefined Saprotroph	0.166831843687558	0.0841328263147905
+Plant Pathogen	0.0768355731551613	0.100197024995067
+Wood Saprotroph	0.110037381459652	0.0392411224216908
+Animal Pathogen-Undefined Saprotroph	0.0544102965502045	0.0482522441028024
+Fungal Parasite-Litter Saprotroph	3.67335085423997e-05	0.0456593148021275
+Endophyte	2.33479560715748e-05	0.0285237171679706
+Endophyte-Plant Pathogen	3.6448976068082e-05	0.0256248682754951
+Endophyte-Lichen Parasite-Plant Pathogen-Undefined Saprotroph	1.88022938798533e-05	0.0197518284039595
+Dung Saprotroph-Undefined Saprotroph-Wood Saprotroph	0.00123334097800882	0.0189154010376693
+Animal Pathogen-Endophyte-Plant Pathogen-Undefined Saprotroph	4.56704210034119e-05	0.018599197617857
+Animal Pathogen-Plant Pathogen-Undefined Saprotroph	0.0256889091323161	0.0102490548696298
+Endophyte-Plant Pathogen-Undefined Saprotroph	0.0606136872576284	0
+Endophyte-Fungal Parasite-Lichen Parasite-Plant Pathogen-Wood Saprotroph	0	0.0167739532335026
+Litter Saprotroph-Wood Saprotroph	0.00700533175970193	0.0143805041248476
+Animal Pathogen-Endophyte-Lichen Parasite-Plant Pathogen-Soil Saprotroph-Wood Saprotroph	0.000101695565554581	0.0158165328960631
+Soil Saprotroph-Undefined Saprotroph	1.01048376910446e-05	0.0148069373772077
+Animal Pathogen-Endophyte-Epiphyte-Fungal Parasite-Plant Pathogen-Wood Saprotroph	0.0525884074415897	5.7176970300108e-06
+Animal Pathogen-Endophyte-Plant Pathogen-Wood Saprotroph	0.00541400820497877	0.00784985729752568
+Animal Pathogen-Endophyte-Wood Saprotroph	0.00812885838738993	0.00596780191973426
+Endophyte-Plant Pathogen-Wood Saprotroph	4.81627330695155e-05	0.00412628261098699
+NULL	0.0146794550752229	1.52992899820038e-05
+Animal Pathogen-Dung Saprotroph-Endophyte-Lichen Parasite-Plant Pathogen-Undefined Saprotroph	0.0139335309720705	4.34770737811883e-06
+Animal Pathogen-Endophyte-Endosymbiont-Epiphyte-Soil Saprotroph-Undefined Saprotroph	0.0126119890798631	0
+Fungal Parasite-Plant Pathogen-Plant Saprotroph	0.00734831174239412	0.00126785700295941
+Leaf Saprotroph	0	0.00161473631008248
+Animal Pathogen-Fungal Parasite-Undefined Saprotroph	0	0.00136978443057012
+Plant Pathogen-Undefined Saprotroph	2.0243427212227e-05	0.000941280219332685
+Animal Pathogen-Endophyte-Fungal Parasite-Plant Pathogen-Wood Saprotroph	0	0.000440087367235065
+Endophyte-Litter Saprotroph-Soil Saprotroph-Undefined Saprotroph	3.57602339844751e-05	0.000329268333934519
+Animal Pathogen-Endophyte-Fungal Parasite-Lichen Parasite-Plant Pathogen-Wood Saprotroph	0	0.000331756378878563
+Animal Pathogen-Endophyte-Epiphyte-Undefined Saprotroph	9.68067332613592e-05	0.000298494911316448
+Animal Pathogen-Endophyte-Epiphyte-Plant Pathogen	4.81138011700099e-05	0.000145838440073132
+Dung Saprotroph-Soil Saprotroph	0	5.82524891705291e-05
+Dung Saprotroph-Undefined Saprotroph	5.05241884552227e-06	3.70029356835971e-05
+Endophyte-Lichen Parasite-Undefined Saprotroph	0	3.41152873413074e-05
+Soil Saprotroph	1.02509437370129e-05	3.12237406931336e-05
+Litter Saprotroph-Plant Pathogen	2.0243427212227e-05	2.83324194426406e-05
+Epiphyte-Plant Pathogen-Wood Saprotroph	2.85730613177896e-05	2.5952766988481e-05
+Epiphyte	5.06085680305673e-06	2.67376776197424e-05
+Animal Pathogen-Endophyte-Plant Pathogen	0	2.29175408234536e-05
+Dung Saprotroph	0	2.15358097848853e-05
+Dung Saprotroph-Wood Saprotroph	0	1.99487152987032e-05
+Animal Endosymbiont-Animal Pathogen-Endophyte-Plant Pathogen-Undefined Saprotroph	0	1.69352245501079e-05
+Dung Saprotroph-Endophyte-Litter Saprotroph-Undefined Saprotroph	0	1.2586913911582e-05
+Dung Saprotroph-Endophyte-Undefined Saprotroph	3.07078151389529e-05	0
+Dung Saprotroph-Plant Saprotroph-Wood Saprotroph	0	6.32076611522695e-06
+Algal Parasite-Bryophyte Parasite-Fungal Parasite-Undefined Saprotroph	0	5.98143363001245e-06
+Animal Pathogen-Clavicipitaceous Endophyte-Fungal Parasite	0	5.57898730222491e-06
+Undefined Saprotroph-Wood Saprotroph	0	4.3492627441383e-06
+Animal Pathogen-Plant Pathogen-Soil Saprotroph-Undefined Saprotroph	0	4.13100128785196e-06
+Ectomycorrhizal-Undefined Saprotroph	0	3.71932486814993e-06
+Endophyte-Fungal Parasite-Plant Pathogen	0	3.24695249038545e-06
+Litter Saprotroph-Soil Saprotroph-Wood Saprotroph	5.06085680305673e-06	1.61508098016035e-06
+Fungal Parasite-Soil Saprotroph-Undefined Saprotroph	1.01217136061135e-05	0
+Dung Saprotroph-Plant Saprotroph	0	2.72371209273695e-06
+Endomycorrhizal-Plant Pathogen-Undefined Saprotroph	0	2.48804494404387e-06
+Plant Pathogen-Plant Saprotroph	0	1.96316320560994e-06
+Litter Saprotroph	0	1.40579355640465e-06
+Animal Pathogen-Endophyte-Plant Pathogen-Dung Saprotroph-Undefined Saprotroph	0	1.40504692856741e-06
+Plant Saprotroph-Wood Saprotroph	5.05471731493413e-06	0
+Fungal Parasite	5.05241884552227e-06	0

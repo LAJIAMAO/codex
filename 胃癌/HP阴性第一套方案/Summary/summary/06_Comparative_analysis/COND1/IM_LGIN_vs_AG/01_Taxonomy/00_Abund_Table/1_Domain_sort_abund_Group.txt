@@ -1,0 +1,3 @@
+Domain	IM_LGIN	AG
+d__Bacteria	99.98929	99.97333
+d__unclassified	0.01071	0.02667

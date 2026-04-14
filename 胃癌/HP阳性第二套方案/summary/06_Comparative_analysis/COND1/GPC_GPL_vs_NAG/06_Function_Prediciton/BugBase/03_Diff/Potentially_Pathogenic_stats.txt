@@ -1,0 +1,24 @@
+
+Number of samples in each treatment group:
+
+GPC_GPL     NAG 
+     34      34 
+
+Relative Abundance with trait (mean):
+  GPC_GPL       NAG 
+0.3023483 0.3264441 
+
+Relative Abundance with trait (median):
+  GPC_GPL       NAG 
+0.3359574 0.3097584 
+
+Standard deviation:
+  GPC_GPL       NAG 
+0.2120335 0.2378275 
+
+Mann-Whitney-Wilcoxon Test was performed.
+p-values is:
+0.8597619 
+
+FDR-corrected p-value is:
+0.8597619 

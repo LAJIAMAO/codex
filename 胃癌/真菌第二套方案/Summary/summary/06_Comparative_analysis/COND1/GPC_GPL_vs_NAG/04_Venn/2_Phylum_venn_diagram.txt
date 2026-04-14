@@ -1,0 +1,7 @@
+Accession	GPC_GPL	NAG
+p__Ascomycota	255681	451456
+p__Basidiomycota	81121	225075
+p__Fungi_unclassified	4468	18397
+p__Mucoromycota	1704	17537
+p__Chytridiomycota	31	55
+p__Mortierellomycota	65	10

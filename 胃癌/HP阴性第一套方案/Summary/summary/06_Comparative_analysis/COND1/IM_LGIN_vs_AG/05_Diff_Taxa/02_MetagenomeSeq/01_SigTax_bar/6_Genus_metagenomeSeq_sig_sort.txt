@@ -1,0 +1,8 @@
+Genus	IM_LGIN1	IM_LGIN2	IM_LGIN3	IM_LGIN4	IM_LGIN5	IM_LGIN6	IM_LGIN7	AG1	AG2	AG3
+g__Roseateles	0	0.01	0.015	0.015	0	0	0	0.005	0.235	0.005
+g__UCG-002	0	0	0	0	0	0	0	0	0.245	0
+g__Catonella	0	0	0.02	0	0	0	0	0.025	0.19	0
+g__unclassified	0	0	0	0.075	0	0	0	0.035	0.025	0.02
+g__Enhydrobacter	0.01	0.035	0.01	0.045	0	0.015	0	0	0	0
+g__Leuconostoc	0.025	0.005	0.005	0	0	0.005	0.005	0	0	0
+g__Actinomyces	0	0	0	0	0.005	0	0	0.015	0	0.01

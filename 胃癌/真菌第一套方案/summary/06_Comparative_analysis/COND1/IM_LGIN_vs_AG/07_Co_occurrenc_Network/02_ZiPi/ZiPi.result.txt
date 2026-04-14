@@ -1,0 +1,5 @@
+ASV_ID	z	module	p	roles	label	role_7
+ASV_23	0	1	0	Peripherals		ultra peripheral
+ASV_6	0	1	0	Peripherals		ultra peripheral
+ASV_59	0	2	0	Peripherals		ultra peripheral
+ASV_31	0	2	0	Peripherals		ultra peripheral

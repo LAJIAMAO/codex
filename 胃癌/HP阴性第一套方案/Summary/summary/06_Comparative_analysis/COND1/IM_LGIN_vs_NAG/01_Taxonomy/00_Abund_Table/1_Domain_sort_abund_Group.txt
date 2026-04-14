@@ -1,0 +1,3 @@
+Domain	IM_LGIN	NAG
+d__Bacteria	99.98929	99.96150
+d__unclassified	0.01071	0.03850

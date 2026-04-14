@@ -1,0 +1,3 @@
+Domain	AG	NAG
+d__Bacteria	99.97333	99.96150
+Others	0.02667	0.0385

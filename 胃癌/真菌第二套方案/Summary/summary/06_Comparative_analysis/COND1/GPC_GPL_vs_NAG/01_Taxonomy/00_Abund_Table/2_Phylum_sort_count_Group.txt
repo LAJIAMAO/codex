@@ -1,0 +1,7 @@
+Phylum	GPC_GPL	NAG
+p__Ascomycota	9833.88462	8360.29630
+p__Basidiomycota	3120.03846	4168.05556
+p__Fungi_unclassified	171.84615	340.68519
+p__Mucoromycota	65.53846	324.75926
+p__Mortierellomycota	2.50000	0.18519
+p__Chytridiomycota	1.19231	1.01852

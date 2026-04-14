@@ -1,0 +1,7 @@
+Accession	IM_LGIN	NAG
+p__Ascomycota	130390	451337
+p__Basidiomycota	11037	225270
+p__Fungi_unclassified	3638	18392
+p__Mucoromycota	20	17475
+p__Chytridiomycota	12	54
+p__Mortierellomycota	48	2

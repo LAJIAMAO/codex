@@ -1,0 +1,26 @@
+Comparison	Taxa	Method	Group	LDA	P.unadj	P.adj	Significance
+IM_LGIN - NAG	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Micrococcales|f__Micrococcaceae|g__Rothia	LEfSe	NAG	3.08735052693103	0.0161396723557796	0.0161396723557796	yes
+IM_LGIN - NAG	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Micrococcales|f__Micrococcaceae|g__Rothia|s__Rothia_unclassified	LEfSe	NAG	3.08735052693103	0.0161396723557796	0.0161396723557796	yes
+IM_LGIN - NAG	d__Bacteria|p__Fusobacteriota|c__Fusobacteriia|o__Fusobacteriales|f__Leptotrichiaceae|g__Leptotrichia	LEfSe	NAG	2.99315747644938	0.00738484834669607	0.00738484834669607	no
+IM_LGIN - NAG	d__Bacteria|p__Fusobacteriota|c__Fusobacteriia|o__Fusobacteriales|f__Leptotrichiaceae|g__Leptotrichia|s__Leptotrichia_unclassified	LEfSe	NAG	2.99315747644938	0.00738484834669607	0.00738484834669607	no
+IM_LGIN - NAG	d__Bacteria|p__Verrucomicrobiota	LEfSe	NAG	2.79967449870356	0.031481114918254	0.031481114918254	no
+IM_LGIN - NAG	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia	LEfSe	NAG	2.79271880829063	0.0399339265011666	0.0399339265011666	no
+IM_LGIN - NAG	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia|o__Verrucomicrobiales	LEfSe	NAG	2.76655455653466	0.0399339265011666	0.0399339265011666	no
+IM_LGIN - NAG	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia|o__Verrucomicrobiales|f__Akkermansiaceae	LEfSe	NAG	2.76655455653466	0.0399339265011666	0.0399339265011666	no
+IM_LGIN - NAG	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia|o__Verrucomicrobiales|f__Akkermansiaceae|g__Akkermansia	LEfSe	NAG	2.76655455653466	0.0399339265011666	0.0399339265011666	no
+IM_LGIN - NAG	d__Bacteria|p__Verrucomicrobiota|c__Verrucomicrobiia|o__Verrucomicrobiales|f__Akkermansiaceae|g__Akkermansia|s__Akkermansia_unclassified	LEfSe	NAG	2.76655455653466	0.0399339265011666	0.0399339265011666	no
+IM_LGIN - NAG	d__Bacteria|p__Patescibacteria|c__Saccharimonadia|o__Saccharimonadales|f__Saccharimonadaceae	LEfSe	NAG	2.45752750798283	0.0111741082918534	0.0111741082918534	no
+IM_LGIN - NAG	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Enterobacterales|f__Aeromonadaceae	LEfSe	NAG	2.14859640435567	0.0485577237802952	0.0485577237802952	no
+IM_LGIN - NAG	d__Bacteria|p__Planctomycetota|c__Planctomycetes	LEfSe	NAG	2.09960144298763	0.0163950718491924	0.0163950718491924	no
+IM_LGIN - NAG	d__Bacteria|p__Cyanobacteriota|c__Vampirivibrionia	LEfSe	NAG	2.07492583712254	0.0474842106913514	0.0474842106913514	no
+IM_LGIN - NAG	d__Bacteria|p__Bacillota|c__Clostridia|o__Lachnospirales|f__Lachnospiraceae|g__Roseburia	LEfSe	NAG	2.03041846394916	0.00548426362552168	0.00548426362552168	no
+IM_LGIN - NAG	d__Bacteria|p__Bacillota|c__Clostridia|o__Lachnospirales|f__Lachnospiraceae|g__Roseburia|s__Roseburia_unclassified	LEfSe	NAG	2.03041846394916	0.00548426362552168	0.00548426362552168	no
+IM_LGIN - NAG	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Enterobacterales|f__Enterobacteriaceae|g__Enterobacter|s__Klebsiella_aerogenes	LEfSe	NAG	1.99367609961339	0.0340823909793972	0.0340823909793972	no
+IM_LGIN - NAG	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Moraxellaceae|g__Enhydrobacter	LEfSe	IM_LGIN	1.91621983570731	0.0324524254017314	0.0324524254017314	no
+IM_LGIN - NAG	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Moraxellaceae|g__Enhydrobacter|s__Enhydrobacter_unclassified	LEfSe	IM_LGIN	1.91621983570731	0.0324524254017314	0.0324524254017314	no
+IM_LGIN - NAG	d__Bacteria|p__Patescibacteria|c__Saccharimonadia|o__Saccharimonadales|f__Saccharimonadaceae|g__Candidatus_Saccharimonas	LEfSe	NAG	1.89176423226516	0.0282053298389794	0.0282053298389794	no
+IM_LGIN - NAG	d__Bacteria|p__Patescibacteria|c__Saccharimonadia|o__Saccharimonadales|f__Saccharimonadaceae|g__Candidatus_Saccharimonas|s__Candidatus_Saccharimonas_unclassified	LEfSe	NAG	1.89176423226516	0.0282053298389794	0.0282053298389794	no
+IM_LGIN - NAG	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Enterobacterales|f__Vibrionaceae|g__Photobacterium	LEfSe	IM_LGIN	1.88609287629875	0.0275318938756295	0.0275318938756295	no
+IM_LGIN - NAG	d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Enterobacterales|f__Vibrionaceae|g__Photobacterium|s__Photobacterium_unclassified	LEfSe	IM_LGIN	1.88609287629875	0.0275318938756295	0.0275318938756295	no
+IM_LGIN - NAG	d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Lactobacillaceae|g__Leuconostoc	LEfSe	IM_LGIN	1.80391166705879	0.0328350346886397	0.0328350346886397	no
+IM_LGIN - NAG	d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Lactobacillaceae|g__Leuconostoc|s__Leuconostoc_unclassified	LEfSe	IM_LGIN	1.80391166705879	0.0328350346886397	0.0328350346886397	no

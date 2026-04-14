@@ -1,0 +1,11 @@
+.vs/
+*.tmp
+~$*
+.Rhistory
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+*.md5

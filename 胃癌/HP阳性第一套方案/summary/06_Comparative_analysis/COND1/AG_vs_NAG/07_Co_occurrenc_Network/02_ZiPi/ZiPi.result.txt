@@ -1,0 +1,17 @@
+ASV_ID	z	module	p	roles	label	role_7
+ASV_16	0	3	0	Peripherals		ultra peripheral
+ASV_17	0	3	0	Peripherals		ultra peripheral
+ASV_84	0	1	0	Peripherals		ultra peripheral
+ASV_1	0	1	0	Peripherals		ultra peripheral
+ASV_48	0	2	0	Peripherals		ultra peripheral
+ASV_45	0	2	0	Peripherals		ultra peripheral
+ASV_3	0.817806419300766	4	0	Peripherals		ultra peripheral
+ASV_13	1.2721433189123	4	0	Peripherals		ultra peripheral
+ASV_24	-0.0908673799223075	4	0	Peripherals		ultra peripheral
+ASV_11	0.817806419300766	4	0	Peripherals		ultra peripheral
+ASV_7	0.36346951968923	4	0	Peripherals		ultra peripheral
+ASV_8	0.36346951968923	4	0	Peripherals		ultra peripheral
+ASV_31	-0.999541179145382	4	0	Peripherals		ultra peripheral
+ASV_103	-0.999541179145382	4	0	Peripherals		ultra peripheral
+ASV_10	-1.90821497836846	4	0	Peripherals		ultra peripheral
+ASV_25	0.36346951968923	4	0	Peripherals		ultra peripheral

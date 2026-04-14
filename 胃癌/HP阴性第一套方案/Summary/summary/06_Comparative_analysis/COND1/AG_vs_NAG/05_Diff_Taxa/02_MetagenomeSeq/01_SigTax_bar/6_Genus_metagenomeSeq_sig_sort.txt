@@ -1,0 +1,15 @@
+Genus	AG1	AG2	AG3	NAG10	NAG1	NAG2	NAG3	NAG4	NAG5	NAG6	NAG7	NAG8	NAG9
+g__Klebsiella	0	0	0.105	0.09	0.1	0.1	0.085	0.015	0.015	0.19	0.115	0.07	0.02
+g__Pseudoleptotrichia	0.24	0.415	0	0.015	0.01	0	0.155	0	0.005	0	0	0	0.05
+g__Erysipelotrichaceae_UCG-003	0	0.69	0	0	0	0	0	0	0	0	0	0	0
+g__UCG-002	0	0.245	0	0	0	0	0	0	0	0	0	0	0
+g__Clostridia_vadinBB60_group_unclassified	0.005	0	0	0.01	0.015	0.015	0.01	0.015	0.05	0.005	0	0	0.005
+g__Auricoccus-Abyssicoccus	0.095	0	0	0	0	0	0	0	0	0	0	0	0
+g__Peptoniphilus	0	0.095	0	0	0	0	0	0	0	0	0	0	0
+g__F0332	0	0.055	0	0	0	0	0	0	0	0	0	0	0
+g__Eikenella	0.03	0	0	0	0	0	0	0	0	0	0	0	0
+g__Lactobacillaceae_unclassified	0	0	0.01	0	0	0	0	0	0	0	0	0	0
+g__Amaricoccus	0	0	0.01	0	0	0	0	0	0	0	0	0	0
+g__[Clostridium]_innocuum_group	0	0	0.01	0	0	0	0	0	0	0	0	0	0
+g__RBG-13-54-9_unclassified	0	0	0.005	0	0	0	0	0	0	0	0	0	0
+g__Variovorax	0	0	0.005	0	0	0	0	0	0	0	0	0	0

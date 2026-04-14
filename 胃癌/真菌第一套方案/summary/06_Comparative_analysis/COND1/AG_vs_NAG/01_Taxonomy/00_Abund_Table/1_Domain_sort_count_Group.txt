@@ -1,0 +1,2 @@
+Domain	AG	NAG
+d__Fungi	13195.00000	13195.00000

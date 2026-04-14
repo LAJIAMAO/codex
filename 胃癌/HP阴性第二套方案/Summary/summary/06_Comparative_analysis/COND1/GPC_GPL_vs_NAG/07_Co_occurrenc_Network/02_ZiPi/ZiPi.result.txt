@@ -1,0 +1,27 @@
+ASV_ID	z	module	p	roles	label	role_7
+ASV_12	1.25417888267139	7	0.495867768595041	Peripherals		peripheral
+ASV_116	0.705475621502658	7	0	Peripherals		ultra peripheral
+ASV_30	0.156772360333924	7	0	Peripherals		ultra peripheral
+ASV_39	0.431123990918291	7	0	Peripherals		ultra peripheral
+ASV_5	-1.48933742317228	7	0	Peripherals		ultra peripheral
+ASV_89	-1.21498579258791	7	0.493827160493827	Peripherals		peripheral
+ASV_99	0.156772360333924	7	0.5	Peripherals		peripheral
+ASV_174	0	1	0.571428571428571	Peripherals		peripheral
+ASV_103	0	1	0.58	Peripherals		peripheral
+ASV_25	0	3	0.59375	Peripherals		peripheral
+ASV_21	0	3	0.592592592592593	Peripherals		peripheral
+ASV_18	0	2	0.375	Peripherals		peripheral
+ASV_10	0	2	0.489795918367347	Peripherals		peripheral
+ASV_40	0	4	0.666666666666667	Connectors	ASV_40	non hub connector
+ASV_11	0	4	0	Peripherals		ultra peripheral
+ASV_49	0.442325868464691	6	0	Peripherals		ultra peripheral
+ASV_57	1.03209369308428	6	0	Peripherals		ultra peripheral
+ASV_84	0.737209780774486	6	0	Peripherals		ultra peripheral
+ASV_75	-0.737209780774486	6	0	Peripherals		ultra peripheral
+ASV_27	0.147441956154897	6	0	Peripherals		ultra peripheral
+ASV_1	-1.62186151770387	6	0	Peripherals		ultra peripheral
+ASV_69	1.15470053837925	8	0	Peripherals		ultra peripheral
+ASV_85	-0.577350269189626	8	0.489795918367347	Peripherals		peripheral
+ASV_61	-0.577350269189626	8	0	Peripherals		ultra peripheral
+ASV_35	0	5	0	Peripherals		ultra peripheral
+ASV_16	0	5	0	Peripherals		ultra peripheral

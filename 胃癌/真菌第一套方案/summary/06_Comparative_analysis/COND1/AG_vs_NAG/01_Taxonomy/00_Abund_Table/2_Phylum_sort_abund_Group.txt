@@ -1,0 +1,7 @@
+Phylum	AG	NAG
+p__Ascomycota	63.31994	63.34288
+p__Basidiomycota	35.41038	31.61551
+p__Mucoromycota	0.86497	2.45253
+p__Fungi_unclassified	0.40116	2.58122
+p__Chytridiomycota	0.00253	0.00758
+p__Mortierellomycota	0.00101	0.00028

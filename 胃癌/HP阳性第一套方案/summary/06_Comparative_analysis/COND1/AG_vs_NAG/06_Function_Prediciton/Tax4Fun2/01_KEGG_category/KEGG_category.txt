@@ -1,0 +1,46 @@
+KEGG_level1	relative_abundance	KEGG_Level2
+Cellular Processes	85.9116942628150611	Cell growth and death
+Others	25.7407143737850781	Drug resistance: Antineoplastic
+Organismal Systems	18.0344248017798670	Immune system
+Cellular Processes	143.2255888751317343	Cell motility
+Genetic Information Processing	215.7518915904010441	Translation
+Human Diseases	3.3635492732859200	Substance dependence
+Organismal Systems	1.3353357757299071	Excretory system
+Genetic Information Processing	124.3027128928715399	Folding, sorting and degradation
+Organismal Systems	3.8536384571692421	Digestive system
+Metabolism	114.8767340163382897	Biosynthesis of other secondary metabolites
+Metabolism	273.1593423749260410	Lipid metabolism
+Cellular Processes	25.0655771444281967	Transport and catabolism
+Metabolism	111.4568644870607557	Glycan biosynthesis and metabolism
+Others	17.8453863589844595	Cancers: Specific types
+Others	37.3445107904765976	Neurodegenerative diseases
+Others	1.0779443495988383	Chemical structure transformation maps
+Metabolism	681.4450115554349168	Amino acid metabolism
+Others	150.8925448102631606	Infectious diseases: Bacterial
+Others	17.6786005879195862	Cardiovascular diseases
+Organismal Systems	37.8922217334420850	Aging
+Genetic Information Processing	14.6666058359391585	Transcription
+Metabolism	354.1534113983684051	Metabolism of cofactors and vitamins
+Environmental Information Processing	0.3523739593202935	Signaling molecules and interaction
+Cellular Processes	387.5353108429614508	Cellular community - prokaryotes
+Metabolism	114.2729866388006741	Metabolism of terpenoids and polyketides
+Metabolism	147.7747065422305184	Metabolism of other amino acids
+Genetic Information Processing	200.2468345113558144	Replication and repair
+Others	3.1471917817732482	Immune diseases
+Organismal Systems	6.0776311179338505	Circulatory system
+Metabolism	258.0466669155177897	Nucleotide metabolism
+Others	10.1024721736272696	Infectious diseases: Viral
+Organismal Systems	11.7177554054184192	Nervous system
+Environmental Information Processing	439.2302226166249852	Signal transduction
+Organismal Systems	46.9175667075253529	Endocrine system
+Others	49.0262666207678137	Cancers: Overview
+Environmental Information Processing	535.1382153122478940	Membrane transport
+Organismal Systems	24.5229427416692722	Environmental adaptation
+Others	0.0259277950700794	Development
+Metabolism	393.0078541616417169	Energy metabolism
+Others	4.8146896142732656	Infectious diseases: Parasitic
+Others	100.2740206122551854	Drug resistance: Antimicrobial
+Others	20.4642966677870355	Endocrine and metabolic diseases
+Metabolism	227.3574117161744823	Xenobiotics biodegradation and metabolism
+Others	3683.9164676713294284	Global and overview maps
+Metabolism	876.9558461871048394	Carbohydrate metabolism

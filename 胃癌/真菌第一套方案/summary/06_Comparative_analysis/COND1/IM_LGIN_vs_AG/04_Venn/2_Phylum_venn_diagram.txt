@@ -1,0 +1,7 @@
+Accession	IM_LGIN	AG
+p__Ascomycota	130390	125326
+p__Basidiomycota	11037	70086
+p__Fungi_unclassified	3638	794
+p__Mucoromycota	20	1712
+p__Mortierellomycota	48	2
+p__Chytridiomycota	12	5

@@ -1,0 +1,10 @@
+	group1	group2	p	p.adj	p.signif	method
+ace	IM_LGIN	AG	0.833333333333333	1	ns	Wilcoxon
+chao1	IM_LGIN	AG	1	1	ns	Wilcoxon
+faith_pd	IM_LGIN	AG	0.183333333333333	1	ns	Wilcoxon
+goods_coverage	IM_LGIN	AG	0.833333333333333	1	ns	Wilcoxon
+observed_features	IM_LGIN	AG	0.488808409149915	1	ns	Wilcoxon
+pielou_e	IM_LGIN	AG	1	1	ns	Wilcoxon
+shannon	IM_LGIN	AG	1	1	ns	Wilcoxon
+simpson	IM_LGIN	AG	1	1	ns	Wilcoxon
+simpson_e	IM_LGIN	AG	0.666666666666667	1	ns	Wilcoxon

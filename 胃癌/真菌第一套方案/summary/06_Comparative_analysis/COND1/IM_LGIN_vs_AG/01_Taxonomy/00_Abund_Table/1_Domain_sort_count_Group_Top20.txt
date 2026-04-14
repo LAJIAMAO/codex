@@ -1,0 +1,2 @@
+Domain	IM_LGIN	AG
+d__Fungi	13195.00000	13195.00000

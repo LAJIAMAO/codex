@@ -1,0 +1,47 @@
+KEGG_level1	relative_abundance	KEGG_Level2
+Organismal Systems	3.9110123955251699	Development and regeneration
+Human Diseases	56.8098016462323940	Infectious disease: viral
+Genetic Information Processing	434.2265810632260354	Translation
+Human Diseases	32.9098647004981757	Cancer: specific types
+Human Diseases	93.2016726378522549	Cardiovascular disease
+Environmental Information Processing	0.8240696247792664	Signaling molecules and interaction
+Environmental Information Processing	466.6089044475984338	Signal transduction
+Organismal Systems	75.6867554355466297	Aging
+Genetic Information Processing	411.6976714613678610	Replication and repair
+Organismal Systems	5.0668418317106179	Excretory system
+Human Diseases	55.1961419486732368	Endocrine and metabolic disease
+Human Diseases	41.4839866586890693	Drug resistance: antineoplastic
+Metabolism	333.9627512706966286	Lipid metabolism
+Human Diseases	13.5472914813317367	Infectious disease: parasitic
+Genetic Information Processing	217.3447954627029333	Folding, sorting and degradation
+Human Diseases	142.6990246076034055	Cancer: overview
+Organismal Systems	0.0080349754749181	Sensory system
+Organismal Systems	41.9339100918917822	Digestive system
+Cellular Processes	143.3230641518422033	Cell growth and death
+Environmental Information Processing	522.8481306168985157	Membrane transport
+Metabolism	693.4359692845619065	Metabolism of cofactors and vitamins
+Metabolism	688.0958058639082537	Energy metabolism
+Organismal Systems	81.7691205805726469	Endocrine system
+Organismal Systems	23.7719830084767452	Nervous system
+Metabolism	246.2684630682621503	Metabolism of other amino acids
+Metabolism	228.4171549551653584	Biosynthesis of other secondary metabolites
+Cellular Processes	0.0902595289389962	Cellular community - eukaryotes
+Organismal Systems	48.8546968840964908	Environmental adaptation
+Human Diseases	4.2600291740963918	Substance dependence
+Metabolism	1102.4293824071403378	Amino acid metabolism
+Organismal Systems	33.2553998612908188	Immune system
+Metabolism	301.3441831883801001	Xenobiotics biodegradation and metabolism
+Cellular Processes	55.2623304478618209	Transport and catabolism
+Genetic Information Processing	4.2529942052235317	Information processing in viruses
+Organismal Systems	10.1165195645306021	Circulatory system
+Human Diseases	6.0738647997878648	Immune disease
+Cellular Processes	356.3209652678631869	Cellular community - prokaryotes
+Metabolism	372.9991530614461226	Nucleotide metabolism
+Metabolism	141.2835692624421995	Metabolism of terpenoids and polyketides
+Metabolism	377.3864659599731226	Glycan biosynthesis and metabolism
+Human Diseases	219.3632454499466462	Infectious disease: bacterial
+Human Diseases	137.1412181345912700	Drug resistance: antimicrobial
+Genetic Information Processing	23.1302265907426658	Transcription
+Cellular Processes	234.5043303780417716	Cell motility
+Metabolism	1355.7528172848799386	Carbohydrate metabolism
+Human Diseases	161.1295452776386981	Neurodegenerative disease

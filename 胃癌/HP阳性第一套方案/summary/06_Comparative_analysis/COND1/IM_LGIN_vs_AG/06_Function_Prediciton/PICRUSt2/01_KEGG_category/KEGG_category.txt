@@ -1,0 +1,47 @@
+KEGG_level1	relative_abundance	KEGG_Level2
+Human Diseases	219.4089365270425844	Infectious disease: bacterial
+Human Diseases	137.1850848267984588	Drug resistance: antimicrobial
+Metabolism	228.4007346033168631	Biosynthesis of other secondary metabolites
+Cellular Processes	55.2536597534387326	Transport and catabolism
+Organismal Systems	0.0077507601287712	Sensory system
+Metabolism	301.2594794180184863	Xenobiotics biodegradation and metabolism
+Cellular Processes	0.0906860306231769	Cellular community - eukaryotes
+Human Diseases	93.1675714625097982	Cardiovascular disease
+Organismal Systems	41.9317470914516690	Digestive system
+Human Diseases	56.7975890162726458	Infectious disease: viral
+Organismal Systems	23.7707882477490209	Nervous system
+Organismal Systems	3.9089419328270161	Development and regeneration
+Cellular Processes	234.6153636885249512	Cell motility
+Metabolism	1102.1108585823599242	Amino acid metabolism
+Environmental Information Processing	466.6310448067274024	Signal transduction
+Metabolism	373.0139419419488718	Nucleotide metabolism
+Metabolism	333.8871043931330291	Lipid metabolism
+Human Diseases	6.0755946341352560	Immune disease
+Human Diseases	55.1664331602192277	Endocrine and metabolic disease
+Organismal Systems	5.0699140468213821	Excretory system
+Genetic Information Processing	434.2882606377680759	Translation
+Metabolism	246.2389239581946754	Metabolism of other amino acids
+Human Diseases	32.8931000827927917	Cancer: specific types
+Human Diseases	13.5443046097574875	Infectious disease: parasitic
+Genetic Information Processing	217.3300089719074606	Folding, sorting and degradation
+Organismal Systems	48.8426943344906235	Environmental adaptation
+Metabolism	377.5717491191878139	Glycan biosynthesis and metabolism
+Environmental Information Processing	523.0599625298237925	Membrane transport
+Metabolism	693.2926843088700934	Metabolism of cofactors and vitamins
+Environmental Information Processing	0.8279869910188339	Signaling molecules and interaction
+Organismal Systems	75.6665721521820700	Aging
+Metabolism	688.1414251939545466	Energy metabolism
+Human Diseases	4.2509517459650432	Substance dependence
+Metabolism	141.2418889084720206	Metabolism of terpenoids and polyketides
+Genetic Information Processing	23.1326462337864740	Transcription
+Genetic Information Processing	4.2547343416687369	Information processing in viruses
+Human Diseases	142.6426158033819434	Cancer: overview
+Cellular Processes	356.3900385697541537	Cellular community - prokaryotes
+Human Diseases	161.0685052114401969	Neurodegenerative disease
+Human Diseases	41.4773044316826187	Drug resistance: antineoplastic
+Organismal Systems	33.2792092951731817	Immune system
+Metabolism	1355.9330923940067350	Carbohydrate metabolism
+Organismal Systems	10.1143339013227838	Circulatory system
+Organismal Systems	81.7474226353275384	Endocrine system
+Cellular Processes	143.3044968350314718	Cell growth and death
+Genetic Information Processing	411.7118618789911579	Replication and repair

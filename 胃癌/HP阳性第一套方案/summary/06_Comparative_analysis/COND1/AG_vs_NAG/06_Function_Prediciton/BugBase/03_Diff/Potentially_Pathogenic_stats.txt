@@ -1,0 +1,24 @@
+
+Number of samples in each treatment group:
+
+ AG NAG 
+  7  34 
+
+Relative Abundance with trait (mean):
+       AG       NAG 
+0.3413110 0.3955818 
+
+Relative Abundance with trait (median):
+       AG       NAG 
+0.3398138 0.3632940 
+
+Standard deviation:
+       AG       NAG 
+0.1594682 0.1975360 
+
+Mann-Whitney-Wilcoxon Test was performed.
+p-values is:
+0.404231 
+
+FDR-corrected p-value is:
+0.404231 

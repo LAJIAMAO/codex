@@ -1,0 +1,4 @@
+Group	color
+AG	#eb0973
+IM_LGIN	#39a6dd
+NAG	#91be3e

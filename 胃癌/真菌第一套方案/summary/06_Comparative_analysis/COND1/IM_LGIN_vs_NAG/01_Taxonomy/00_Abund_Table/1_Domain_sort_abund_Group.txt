@@ -1,0 +1,2 @@
+Domain	IM_LGIN	NAG
+d__Fungi	100.00000	100.00000

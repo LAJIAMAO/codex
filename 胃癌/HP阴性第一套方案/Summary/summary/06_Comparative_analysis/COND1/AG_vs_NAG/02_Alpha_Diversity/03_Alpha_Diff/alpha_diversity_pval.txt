@@ -1,0 +1,10 @@
+	group1	group2	p	p.adj	p.signif	method
+ace	AG	NAG	0.370629370629371	0.843356643356643	ns	Wilcoxon
+chao1	AG	NAG	0.468531468531469	0.843356643356643	ns	Wilcoxon
+faith_pd	AG	NAG	0.370629370629371	0.843356643356643	ns	Wilcoxon
+goods_coverage	AG	NAG	0.67175335428125	1	ns	Wilcoxon
+observed_features	AG	NAG	0.175701884260093	0.843356643356643	ns	Wilcoxon
+pielou_e	AG	NAG	0.937062937062937	1	ns	Wilcoxon
+shannon	AG	NAG	0.937062937062937	1	ns	Wilcoxon
+simpson	AG	NAG	1	1	ns	Wilcoxon
+simpson_e	AG	NAG	0.468531468531469	0.843356643356643	ns	Wilcoxon

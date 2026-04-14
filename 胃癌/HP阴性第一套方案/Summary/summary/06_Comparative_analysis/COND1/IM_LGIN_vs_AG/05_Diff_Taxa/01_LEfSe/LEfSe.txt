@@ -1,0 +1,7 @@
+Comparison	Taxa	Method	Group	LDA	P.unadj	P.adj	Significance
+AG - IM_LGIN	d__Bacteria|p__Bacillota|c__Clostridia|o__Lachnospirales|f__Lachnospiraceae|g__Roseburia	LEfSe	AG	3.47683229127223	0.0274031597690534	0.0274031597690534	yes
+AG - IM_LGIN	d__Bacteria|p__Bacillota|c__Clostridia|o__Lachnospirales|f__Lachnospiraceae|g__Roseburia|s__Roseburia_unclassified	LEfSe	AG	3.47683229127223	0.0274031597690534	0.0274031597690534	yes
+AG - IM_LGIN	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Actinomycetales	LEfSe	AG	3.0226085419749	0.0106833589165755	0.0106833589165755	yes
+AG - IM_LGIN	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Actinomycetales|f__Actinomycetaceae	LEfSe	AG	3.0226085419749	0.0106833589165755	0.0106833589165755	yes
+AG - IM_LGIN	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Actinomycetales|f__Actinomycetaceae|g__Schaalia	LEfSe	AG	2.96462155609022	0.0106833589165755	0.0106833589165755	no
+AG - IM_LGIN	d__Bacteria|p__Actinomycetota|c__Actinobacteria|o__Actinomycetales|f__Actinomycetaceae|g__Schaalia|s__Schaalia_unclassified	LEfSe	AG	2.96462155609022	0.0106833589165755	0.0106833589165755	no

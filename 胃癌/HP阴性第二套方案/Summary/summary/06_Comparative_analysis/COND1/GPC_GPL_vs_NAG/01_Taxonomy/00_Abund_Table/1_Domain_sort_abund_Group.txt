@@ -1,0 +1,3 @@
+Domain	GPC_GPL	NAG
+d__Bacteria	99.98700	99.95600
+d__unclassified	0.01300	0.04400
